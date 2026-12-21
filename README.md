@@ -12,7 +12,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2610.07987-b31b1b.svg)](https://arxiv.org/abs/2610.07987)
 [![PDF](https://img.shields.io/badge/Paper-PDF-343cff.svg)](paper/2610.07987v1.pdf)
 
-**Contents:** [Overview](#overview) · [Results](#results) · [Usage](#usage) · [Agent Setup](#agent-assisted-setup) · [Citation](#citation)
+**Contents:** [Overview](#overview) · [Results](#results) · [Usage](#usage) · [Agent Setup](#agent-assisted-setup) · [Model Weights](#model-weights) · [Citation](#citation)
 
 ## Overview
 
@@ -122,9 +122,9 @@ curl --fail http://127.0.0.1:30000/health
 
 Run the [image/video request examples](.agents/skills/visionweave-setup/references/inference.md#send-requests). Detailed [setup and troubleshooting](.agents/skills/visionweave-setup/references/environment.md) and [development/baseline instructions](.agents/skills/visionweave-setup/references/development.md) live alongside the skill and can also be followed manually.
 
-## Model Weights:
+## Model Weights
 
-Due to internal policies, model weights are currently unavailable but will be released pending future compliance approval. In the meantime, we are also collaborating with the open-source community toward an independently reproducible version of VisionWeave and will share updates as this effort progresses. Stay tuned.
+Official weights are not yet released due to internal policies; release is pending compliance approval.
 
 An independent community reproduction is available: [YanFang/VisionWeave-Qwen3.5-4B-BF16](https://huggingface.co/YanFang/VisionWeave-Qwen3.5-4B-BF16). It provides a BF16 VisionWeave checkpoint trained on Qwen3.5-4B, with a bundled inference runtime, benchmark report and checksum verification. These are unofficial weights, separate from the paper's checkpoints. Thanks to [YanFang](https://huggingface.co/YanFang) for reproducing and releasing them.
 
