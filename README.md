@@ -126,6 +126,8 @@ Run the [image/video request examples](.agents/skills/visionweave-setup/referenc
 
 Due to internal policies, model weights are currently unavailable but will be released pending future compliance approval. In the meantime, we are also collaborating with the open-source community toward an independently reproducible version of VisionWeave and will share updates as this effort progresses. Stay tuned.
 
+An independent community reproduction is available: [YanFang/VisionWeave-Qwen3.5-4B-BF16](https://huggingface.co/YanFang/VisionWeave-Qwen3.5-4B-BF16). It provides a BF16 VisionWeave checkpoint trained on Qwen3.5-4B, with a bundled inference runtime, benchmark report and checksum verification. These are unofficial weights, separate from the paper's checkpoints. Thanks to [YanFang](https://huggingface.co/YanFang) for reproducing and releasing them.
+
 ## Citation
 
 If VisionWeave is useful for your research, please cite our [paper](https://arxiv.org/abs/2610.07987).
